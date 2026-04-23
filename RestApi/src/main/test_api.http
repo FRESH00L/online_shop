@@ -1,0 +1,21 @@
+### Pobierz wszystkie produkty
+GET http://localhost:8080/api/products
+
+### Dodaj nowy produkt
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "name": "Laptop PRO"
+}
+
+### Aktualizuj produkt
+PUT http://localhost:8080/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Laptop Ultra"
+}
+
+### Usuń produkt
+DELETE http://localhost:8080/api/products/1
